@@ -76,7 +76,7 @@ profile을 ‘tc’ 로 지정하여 테스트를 수행합니다.
 
 테스트를 수행하는데 필요한 처리를 담당하는 extension 클래스인 `DataSourcePostgresTestSupportExtension` 을 적용합니다. 테스트 케이스를 수행할 때마다 실행해야 하는 코드의 자동화를 담당합니다.
 
-## @ContextConfiguration(classes = {FlywayConfiguration.class, ‘테스트대상Repository’.class})
+## @ContextConfiguration(classes = {FlywayConfiguration.class, JpaConfiguration.class, ‘테스트대상Repository’.class})
 
 프로젝트 구성에 맞추어 `FlywayConfiguration`, `JpaConfiguration`클래스 (src/main/java 내의 @Configuration 클래스) 와 테스트 대상이 되는 Repository 구현 클래스를 지정해야 합니다. 위의 예제 코드에서는 `UserRepository` 를 테스트 하는 경우에 대한 코드 입니다.
 

@@ -74,7 +74,7 @@ profile을 ‘tc’ 로 지정하여 테스트를 수행합니다.
 
 ## @ExtendWith(DataSourcePostgresTestSupportExtension.class)
 
-테스트를 수행하는데 필요한 처리를 담당하는 extension 클래스인 DataSourcePostgresTestSupportExtension 을 적용합니다. 테스트 케이스를 수행할 때마다 실행해야 하는 코드의 자동화를 담당합니다.
+테스트를 수행하는데 필요한 처리를 담당하는 extension 클래스인 `DataSourcePostgresTestSupportExtension` 을 적용합니다. 테스트 케이스를 수행할 때마다 실행해야 하는 코드의 자동화를 담당합니다.
 
 ## @ContextConfiguration(classes = {FlywayConfiguration.class, ‘테스트대상Repository’.class})
 

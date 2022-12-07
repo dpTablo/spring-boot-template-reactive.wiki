@@ -33,10 +33,13 @@ src/test/java 하위에 클래스 속성을 변경하여 테스트 대상 Postgr
 @Testcontainers
 @ExtendWith(DataSourcePostgresTestSupportExtension.class)
 @ContextConfiguration(classes = {
+        FlywayConfiguration.class,
         JpaConfiguration.class,
         UserRepository.class,
         UserRoleRepository.class,
-        User.class, UserRole.class})
+        User.class,
+        UserRole.class
+})
 @EnableAutoConfiguration
 class UserRepositoryTest {
     @Autowired
@@ -75,7 +78,7 @@ profile을 ‘tc’ 로 지정하여 테스트를 수행합니다.
 
 ## @ContextConfiguration(classes = {FlywayConfiguration.class, ‘테스트대상Repository’.class})
 
-프로젝트 구성에 맞추어 `FlywayConfiguration` (src/main/java 내의 @Configuration 클래스) 와 테스트 대상이 되는 Repository 구현 클래스를 지정해야 합니다. 위의 예제 코드에서는 `DefaultUserR2DbcRepository` 를 테스트 하는 경우에 대한 코드 입니다.
+프로젝트 구성에 맞추어 `FlywayConfiguration`, `JpaConfiguration`클래스 (src/main/java 내의 @Configuration 클래스) 와 테스트 대상이 되는 Repository 구현 클래스를 지정해야 합니다. 위의 예제 코드에서는 `UserRepository` 를 테스트 하는 경우에 대한 코드 입니다.
 
 ## @EnableAutoConfiguration
 

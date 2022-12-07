@@ -56,9 +56,9 @@ class UserRepositoryTest {
 }
 ```
 
-## @DataR2dbcTest
+## @DataJpaTest
 
-R2dbc 구성 요소에 대한 테스트를 수행하기 위한 어노테이션입니다. 전체 자동 구성이 비활성화 되고 Data R2dbc 테스트와 관련된 구성만 적용됩니다.
+JPA 구성 요소에 대한 테스트를 수행하기 위한 어노테이션입니다. 전체 자동 구성이 비활성화 되고 Data JPA 테스트와 관련된 구성만 적용됩니다.
 
 ## @AutoConfigureTestDatabase(replace = AutoConfigureTestDatabase.Replace.NONE)
 
